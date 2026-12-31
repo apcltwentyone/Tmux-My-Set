@@ -7,28 +7,6 @@ pkg install -y nasm
 pkg install -y rust
 pkg install -y golang
 pip install requests pycryptodome
-
-clang -o prog prog.c
-./prog
-
-clang++ -o prog prog.cpp
-
-clang -fsanitize=address -g -o prog prog.c
-
-python prog.py
-
-clang -o prog prog.s
-
-rustc prog.rs -o prog
-./prog
-
-cargo build --release
-
-go build -o prog prog.go
-./prog
-
-go run prog.go
-
 2.Sec Tools
 pkg install -y gdb
 pkg install -y radare2
